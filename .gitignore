@@ -1,0 +1,31 @@
+# Python / Django
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv/
+venv/
+env/
+
+# Database (PostgreSQL / Local backups)
+*.sql
+*.dump
+
+# Testing & Coverage reports
+.pytest_cache/
+.coverage
+htmlcov/
+coverage/
+
+# Node / React (Frontend)
+node_modules/
+dist/
+dist-ssr/
+*.local
+.eslintcache
+
+# IDEs and System files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
